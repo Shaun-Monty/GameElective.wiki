@@ -39,18 +39,36 @@ This game will be set apart from others but its unique concept and is highly cha
 ### Animation and Visual Design - This is not a strong skill for me so a lot of effort will be needed to create a visually impressive game.
 ### Budget - Capital is needed to register an app and a company to be able to list an app on the appropriate market place.
 
-Project duration - 3/2/2022 - 17/4/2022 - 6 weeks of development Time.
-Alpha Due Date - 17/4/2022
-Game Engine - UNITY
-Target Platform - Android/IOS, - Low End Phone requirements. 
-Primary Programing language - C# - Unity Primarily uses C# in its Development Language.
-Team Size - 1 Programmer + 1 Animator/Visual Design -  Total Team Size 2
-Project Methodology - Waterfall Method
+## Project duration - 3/2/2022 - 17/4/2022 - 6 weeks of development Time.
+## Alpha Due Date - 17/4/2022
+## Game Engine - UNITY
+## Target Platform - Android/IOS, - Low End Phone requirements. 
+## Primary Programing language - C# - Unity Primarily uses C# in its Development Language.
+## Team Size - 1 Programmer + 1 Animator/Visual Design -  Total Team Size 2
+## Project Methodology - Waterfall Method
 We will use waterfall for you methodology due to it being the fastest and easiest way to develop, for this small scale project with minimal user input.
-Budget - $250/p year
+## Budget - $250/p year
 $99 - to have your app registered on the IOS/GOOGLE Store. $150 for online services to take care of app purchases.
-Supported Software - Android + IOS
-Target Audience - 
+## Supported Software - Android + IOS
+## Target Audience 
+Our Primary target audience are people who enjoy challenging 2D platforming games. There is a huge following for games such as 'Meat boy', 'Celest' and 'Hollow Knight'. All games that are based around difficult 2D platforming. This games are only on PC or Console. So bringing these game concepts to mobile is an effective way to build a primary player base. 
+Our Secondary target audience is people who are indifferent to the type of game but who are seeking a new fun game to play with their friends. 
+
+# Gameplay Overview 
+## Core Functionality.
+### Feature 1 - 2D Movement
+For this game to work it will need a precise movement mechanic that makes every movement of the EVO feel nature and fair whenever a wrong move has been entered. 
+### Feature 2 - EVOLUTION TABLE
+This will be a Characteristic matrix that will determine what abilities are given to the EVO to help it Navigate the world. A certain amount of points will be needed to access certain abilities. There will also be different types of Evolution Points to gain that will change the outcome of what is given.
+Such as if the character spends more time in the water it will gain benefits that help it move in the water better.
+### Feature 3 - EVO Offspring
+At any point of the game the player can mate their current EVO with another players EVO to create new 'offspring' That will carry over certain gain abilities that will create gameplay advantage through real world co-operation. 
+### Feature 4 - The 2D World
+The world that the EVO's Move around will need to be challenging as well as expansive. What this means is that the world will have weight on the player. to create a journey that each specific EVO will undertake. Creating reward for the player.
+### Feature 5 - EVOLUTIONS
+These are the abilities that each EVO can gain through exploration. i.e Flying, Under water Breathing, camouflage, jump height, roll speed etc.
+
+# User Interface
 
  
  
