@@ -6,4 +6,23 @@
 ### High Concept
 ### Selling Points
 
+## Project Parameters
+### Constraints
+### Project Duration
+### Alpha Timeline
+### Engine Format
+### Target Platforms
+### Primary Programming Language
+### Team size
+### Project Methodology
+### Budget
+### Supported Software
+### Target Audience
+
+# Gameplay Overview
+## Core Functionality
+
+# UI Design Philosophy
+
+
 
