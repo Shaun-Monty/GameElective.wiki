@@ -19,10 +19,10 @@
 ### Supported Software
 ### Target Audience
 
-# Gameplay Overview
-## Core Functionality
+## Gameplay Overview
+### Core Functionality
 
-# UI Design Philosophy
+## UI Design Philosophy
 
 
 
