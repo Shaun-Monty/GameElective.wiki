@@ -21,5 +21,19 @@
 ### Core Functionality
 ### UI Design Philosophy
 
+# Executive Summary
+## Mission Statement
+Our mission is to create a new type of mobile game that breaks the current mold of cash grab/Microtransaction heavy games, that recaptures the inherent fun video games are known for.
+## Concept
+EVO's(Main title) gives you a blank slate character called an EVO. You will take control of this character and help it navigate an open 2D world, where its main goal is to evolve. As the character moves around the 2D world it will gain Evolution Points (EP) and this will determine what kind of characteristics that will emerge from each EVO. Such as faster movement, flying abilities, underwater breathing and much more. The EVOLUTION TABLE is unknown to the player and will express random characteristics depending on what actions the player makes, giving the player a unique experience each play through. The Main challenge of the game is navigate the world and use your evolved features to help you move through each 2D Platform challenge.
+## Selling Points
+1 - Unique Experience Each playthrough. - Each time the player starts a new game each new decision the player makes will produce different characteristic this will then give the player new challenges depending on what outcome the player gets. 
+2 - EVO offspring - During a playthrough the player can mate their EVO with another players EVO to create new EVO offspring that will carry the parent EVO's favorite characteristics over to a new playthrough creating a unique advantage through real world co-operation.
+3 - This will be a challenging game to create the drive to find new combinations and 'EVO Builds' that will intrinsically reward the player through trial and error as well as real world co-operation. 
+4 - The primary target audience is a large range from 12yrs to 40yrs old. This game will be accessible to everyone who enjoys a challenge and the UI will be simple enough for anyone of any age to pick up and play. This would also create a good sense of community where family's and groups of friends can all play share their experiences. 
+5 - This game will be set apart from others but its unique concept and is highly challenging gameplay. The gameplay will need to be challenging enough to create drive to play and a sense of accomplishment. 
 
+# Project Parameters
+
+  
 
