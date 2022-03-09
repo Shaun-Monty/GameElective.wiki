@@ -76,6 +76,30 @@ The world that the EVO's Move around will need to be challenging as well as expa
 These are the abilities that each EVO can gain through exploration. i.e Flying, Under water Breathing, camouflage, jump height, roll speed etc.
 
 # User Interface
+## Design Philosophy
+The design philosophy EVO's will go with is a minimalistic take. The UI will need to be as minimal as possible to convey simplicity to each user. The game needs to convey its core ideas without implicitly telling the player exactly what to do. The more effective this is, the better the experience will be and create a more personal journey.
+
+### Main Start
+![Main Title 1-1](https://user-images.githubusercontent.com/84878339/157389954-ddd72f52-fe5f-43ea-88ab-88664624ba37.png)
+This is the first Screen that the player will see with a prompt to just tap to start with their journey.
+### Status Screen
+![Stats](https://user-images.githubusercontent.com/84878339/157390074-3b0c2674-581a-46a6-8267-be9685eaa24c.PNG)
+At any point the player can just tap the EVO on the screen and it will zoom in to a paused state and show you the EVO's Stats from here you can select the settings and other options such as restarting the journey and the mating option.
+### Settings Screen
+![Settings](https://user-images.githubusercontent.com/84878339/157390277-5b8365c3-405d-413b-80ed-4a0942d1789e.PNG)
+This is the settings screen that will help the player access important options.
+### HUD aka No hud.
+![HUD](https://user-images.githubusercontent.com/84878339/157390393-d3da9ec8-3dd8-4615-a05d-74931288dc75.PNG)
+So there will be no main Heads up display in the game this helps with gameplay clarity and makes it easier for the player to navigate the world. Things such as health and stamina will be indicated by the EVO eyes. Eyes wide open means they are healthy and ready to go.
+### Death State
+![Death State](https://user-images.githubusercontent.com/84878339/157390646-d0064d57-997e-4d42-b9fb-bdf38c6ca695.PNG)
+If the EVO health Drops to Zero the EVO's eyes will turn to crosses indicating the failure and then the player will need to tap the screen to restart. 
+
+### Idle State
+![Idle State](https://user-images.githubusercontent.com/84878339/157390802-5c99cf55-20d0-4a91-a6d4-a85f7f68c04b.PNG)
+If the player has left the game for a certain amount of time idling this animation of the evo will play simulating that the evo is asleep. If the player wants to pause the game they can hold their finger on the EVO initiating a paused idle state.
+ 
+ 
 
  
  
