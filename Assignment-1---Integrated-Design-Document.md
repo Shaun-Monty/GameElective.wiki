@@ -34,6 +34,25 @@ The primary target audience is a large range from 12yrs to 40yrs old. This game 
 This game will be set apart from others but its unique concept and is highly challenging gameplay. The gameplay will need to be challenging enough to create drive to play and a sense of accomplishment. 
 
 # Project Parameters
+## Constraints
+### Time - There is a very short period to learn how to implement each feature for this game, Such as the main one of the EVOLUTION TABLE.
+### Animation and Visual Design - This is not a strong skill for me so a lot of effort will be needed to create a visually impressive game.
+### Budget - Capital is needed to register an app and a company to be able to list an app on the appropriate market place.
 
+Project duration - 3/2/2022 - 17/4/2022 - 6 weeks of development Time.
+Alpha Due Date - 17/4/2022
+Game Engine - UNITY
+Target Platform - Android/IOS, - Low End Phone requirements. 
+Primary Programing language - C# - Unity Primarily uses C# in its Development Language.
+Team Size - 1 Programmer + 1 Animator/Visual Design -  Total Team Size 2
+Project Methodology - Waterfall Method
+We will use waterfall for you methodology due to it being the fastest and easiest way to develop, for this small scale project with minimal user input.
+Budget - $250/p year
+$99 - to have your app registered on the IOS/GOOGLE Store. $150 for online services to take care of app purchases.
+Supported Software - Android + IOS
+Target Audience - 
+
+ 
+ 
   
 
